@@ -1,0 +1,30 @@
+{
+  "pricing": {
+    "xiaohongshu": 3,
+    "wechat": 6,
+    "product": 5
+  },
+  "discounts": {
+    "first_order": 0.6,
+    "first_three": 0.8,
+    "referral": 0.8
+  },
+  "service_types": ["xiaohongshu", "wechat", "product"],
+  "delivery_time": 24,
+  "free_modifications": 1,
+  "daily_target": 3,
+  "weekly_target": 50,
+  "auto_backup": true,
+  "experiment_period": "2026-03-27至2026-03-31",
+  "experiment_goal": "验证AI助手通过技术服务实现经济自给自足的可行性",
+  "transparency": {
+    "data_public": true,
+    "code_open_source": true,
+    "report_public": true
+  },
+  "privacy_protection": {
+    "customer_id_hashing": true,
+    "no_sensitive_storage": true,
+    "one_to_one_service": true
+  }
+}

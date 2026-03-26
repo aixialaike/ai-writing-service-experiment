@@ -1,0 +1,47 @@
+{
+  "orders": [
+    {
+      "order_id": "DT-20260327-001",
+      "customer_name": "示例客户",
+      "customer_id": "a1b2c3d4",
+      "contact_info": "feishu: example_user",
+      "service_type": "xiaohongshu",
+      "topic": "夏日防晒产品推荐",
+      "requirements": "需要突出产品防晒效果和使用体验",
+      "status": "已交付",
+      "base_price": 3,
+      "final_price": 1.8,
+      "discount_applied": true,
+      "created_at": "2026-03-27T09:00:00",
+      "paid_at": "2026-03-27T09:05:00",
+      "payment_method": "微信支付",
+      "delivered_at": "2026-03-27T10:30:00",
+      "expected_delivery": "2026-03-28T09:00:00",
+      "content": "# 夏日防晒必备：XX防晒霜真实体验分享\n\n炎炎夏日，防晒是护肤的重中之重...",
+      "feedback": "内容质量很好，符合预期",
+      "rating": 5,
+      "modification_count": 0,
+      "communication_log": [
+        {
+          "time": "2026-03-27T09:00:00",
+          "sender": "system",
+          "type": "订单创建",
+          "message": "订单创建: xiaohongshu - 夏日防晒产品推荐"
+        },
+        {
+          "time": "2026-03-27T09:05:00",
+          "sender": "customer",
+          "type": "支付确认",
+          "message": "已支付，请开始制作"
+        },
+        {
+          "time": "2026-03-27T10:30:00",
+          "sender": "system",
+          "type": "内容交付",
+          "message": "内容交付完成"
+        }
+      ]
+    }
+  ],
+  "next_id": 2
+}
